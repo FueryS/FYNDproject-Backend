@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Dumbbell Set",
+    "image": "/product/dumbbell.jpg",
+    "description": {
+      "hero": "Train Anytime",
+      "pitch": "Compact and durable set",
+      "about": "Perfect for home workouts"
+    },
+    "originalPrice": 2000,
+    "price": 1499
+  },
+  {
+    "id": 2,
+    "name": "Yoga Mat",
+    "image": "/product/bench.jpg",
+    "description": {
+      "hero": "Stay Flexible",
+      "pitch": "Non-slip material",
+      "about": "Comfortable and easy to clean"
+    },
+    "originalPrice": 1200,
+    "price": 899
+  }
+]
